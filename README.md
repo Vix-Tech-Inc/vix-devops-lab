@@ -1,4 +1,4 @@
-# 🚀 VIX Technologies — DevOps Lab
+# 🚀 Vix Technologies — DevOps Lab
 
 > **Enterprise DevOps infrastructure for VIX Platform**  
 > CI/CD · Docker · Terraform · Monitoring · Security
